@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:doctest:doctest:*:*:*:*:*:*:*:*",
+      "reason": "github doctest/doctest"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc-c++",
+      "git"
+    ],
+    "Provides": [
+      "doctest = 2.4.12-1",
+      "doctest-static = 2.4.12-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/doctest@2.4.12-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3e5e93754018dad873487c44e8b48b6f75459e943191a3c2eb6885d6d5a81688",
+  "metadata_format": 2,
+  "package_dir": "doctest",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/doctest.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v2.4.12.tar.gz",
+        "gost12": "dd041478968b81160be1b17c105f56a0eccd373460aa0e7030138d51681a2ad2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v2.4.12.tar.gz",
+        "remote_url": "https://github.com/doctest/doctest/archive/refs/tags/v2.4.12.tar.gz",
+        "sha256": "73381c7aa4dee704bd935609668cf41880ea7f19fa0504a200e13b74999c2d70",
+        "size": 2188849,
+        "token": "https://github.com/doctest/doctest/archive/refs/tags/v2.4.12.tar.gz",
+        "wanted": "v2.4.12.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.4.12-1",
+    "gost12": "892952b773f104b6aaca3de71f6fdc707f6ce4916eb6ce9c3e28372b95cfef29",
+    "license": "MIT AND CC-BY-4.0 AND BSL-1.0 AND BSD-3-Clause",
+    "name_tag": "doctest",
+    "preprocessed_sha256": "d58c1b1be385bdd008c1eb4f788912d0e817638a0c55220d64532d6a87af9234",
+    "release": "1",
+    "sha256": "155041dc4158ef2fd457f6e020a577d4e46637e4d6b8a240c9121d66622f347d",
+    "summary": "Header-only C++ testing framework",
+    "url": "https://github.com/doctest/doctest",
+    "version": "2.4.12"
+  },
+  "upstream_hints": {
+    "github": [
+      "doctest/doctest"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

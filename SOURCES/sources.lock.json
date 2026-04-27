@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "v2.4.12.tar.gz",
+      "gost12": "dd041478968b81160be1b17c105f56a0eccd373460aa0e7030138d51681a2ad2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v2.4.12.tar.gz",
+      "remote_url": "https://github.com/doctest/doctest/archive/refs/tags/v2.4.12.tar.gz",
+      "sha256": "73381c7aa4dee704bd935609668cf41880ea7f19fa0504a200e13b74999c2d70",
+      "size": 2188849,
+      "token": "https://github.com/doctest/doctest/archive/refs/tags/v2.4.12.tar.gz",
+      "wanted": "v2.4.12.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "doctest",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.4.12-1",
+    "name": "doctest",
+    "release": "1",
+    "version": "2.4.12"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "doctest.spec",
+    "gost12": "892952b773f104b6aaca3de71f6fdc707f6ce4916eb6ce9c3e28372b95cfef29",
+    "preprocessed_sha256": "d58c1b1be385bdd008c1eb4f788912d0e817638a0c55220d64532d6a87af9234",
+    "sha256": "155041dc4158ef2fd457f6e020a577d4e46637e4d6b8a240c9121d66622f347d"
+  }
+}

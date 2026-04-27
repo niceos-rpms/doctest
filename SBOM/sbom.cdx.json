@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/doctest/doctest"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND CC-BY-4.0 AND BSL-1.0 AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "doctest",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "doctest"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "155041dc4158ef2fd457f6e020a577d4e46637e4d6b8a240c9121d66622f347d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3e5e93754018dad873487c44e8b48b6f75459e943191a3c2eb6885d6d5a81688"
+        }
+      ],
+      "purl": "pkg:rpm/doctest@2.4.12-1",
+      "type": "library",
+      "version": "2.4.12-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73381c7aa4dee704bd935609668cf41880ea7f19fa0504a200e13b74999c2d70"
+        }
+      ],
+      "name": "v2.4.12.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/doctest/doctest/archive/refs/tags/v2.4.12.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v2.4.12.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/doctest/doctest"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND CC-BY-4.0 AND BSL-1.0 AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "doctest",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "doctest"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "155041dc4158ef2fd457f6e020a577d4e46637e4d6b8a240c9121d66622f347d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3e5e93754018dad873487c44e8b48b6f75459e943191a3c2eb6885d6d5a81688"
+        }
+      ],
+      "purl": "pkg:rpm/doctest@2.4.12-1",
+      "type": "library",
+      "version": "2.4.12-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
